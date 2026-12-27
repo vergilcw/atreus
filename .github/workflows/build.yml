@@ -7,7 +7,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: make setup
+      # Keyboardio's package server sometimes answers 503, so try up to four times.
+      - run: make setup || (sleep 20; make setup) || (sleep 60; make setup) || (sleep 120; make setup)
       - run: make compile
       - uses: actions/upload-artifact@v4
         with:
