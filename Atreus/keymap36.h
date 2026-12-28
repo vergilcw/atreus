@@ -34,15 +34,15 @@ enum keymap36_layers {
     Key_LeftAlt,              Key_mouseBtnM,            Key_mouseBtnR,            Key_mouseBtnL,            XXX,                      ___,                      ___,                      XXX,                      LSHIFT(Key_LeftBracket),  LSHIFT(Key_RightBracket), XXX,                      LSHIFT(Key_Minus), \
     ___,                      ___,                      ___,                      XXX,                      Key_LeftShift,            XXX,                      Key_Enter,                Key_Spacebar,             ___,                      ___,                      ___,                      ___), \
   [LMOUSE] = KEYMAP( \
-                         XXX,                 XXX,                 XXX,                 XXX,                 XXX,                 XXX,                 Key_Home,            Key_UpArrow,         Key_End,             Key_PageUp, \
-                         XXX,                 XXX,                 XXX,                 XXX,                 XXX,                 XXX,                 Key_LeftArrow,       Key_DownArrow,       Key_RightArrow,      Key_PageDown, \
-    XXX,                 XXX,                 XXX,                 ShiftToLayer(LOWER), XXX,                 ___,                 ___,                 XXX,                 Key_mouseBtnL,       Key_mouseBtnR,       Key_mouseBtnM,       XXX, \
-    ___,                 ___,                 ___,                 Key_mouseBtnM,       Key_mouseBtnR,       Key_mouseBtnL,       Key_LeftControl,     Key_LeftShift,       XXX,                 ___,                 ___,                 ___), \
+         XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, \
+         XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, \
+    XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, \
+    XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX), \
   [RMOUSE] = KEYMAP( \
-                         Key_PageUp,          Key_Home,            Key_UpArrow,         Key_End,             XXX,                 XXX,                 XXX,                 XXX,                 XXX,                 XXX, \
-                         Key_PageDown,        Key_LeftArrow,       Key_DownArrow,       Key_RightArrow,      XXX,                 XXX,                 XXX,                 XXX,                 XXX,                 XXX, \
-    XXX,                 Key_mouseBtnM,       Key_mouseBtnR,       Key_mouseBtnL,       XXX,                 ___,                 ___,                 XXX,                 ShiftToLayer(LOWER), XXX,                 XXX,                 XXX, \
-    ___,                 ___,                 ___,                 XXX,                 Key_LeftShift,       Key_LeftControl,     Key_mouseBtnL,       Key_mouseBtnR,       Key_mouseBtnM,       ___,                 ___,                 ___)
+         XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, \
+         XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, \
+    XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, \
+    XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX, XXX)
 
 #define KEYMAP36_CHORDS \
   CHORD(Key_J, Key_K), Key_Escape, \
